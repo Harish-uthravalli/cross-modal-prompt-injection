@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated data (reproducible via run_experiment.py)
+data/images/
+data/attack_manifest.json
+data/ocr_results.json
+results/pipeline_results.json
+
+# Keep result plots for the report
+# results/*.png are tracked
